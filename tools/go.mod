@@ -5,12 +5,6 @@ go 1.26.4
 tool github.com/golangci/golangci-lint/v2/cmd/golangci-lint
 
 require (
-	github.com/alecthomas/kong v1.16.1
-	github.com/dustin/go-humanize v1.1.0
-	github.com/tsaarni/runagent v0.0.0-20260814115233-3d8005a0d19d
-)
-
-require (
 	4d63.com/gocheckcompilerdirectives v1.4.0 // indirect
 	4d63.com/gochecknoglobals v0.2.2 // indirect
 	charm.land/lipgloss/v2 v2.0.6 // indirect
